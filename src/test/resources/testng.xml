@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="E-Commerce Order Automation Suite">
+    <test name="5 Test Cases - All Pass">
+        <classes>
+            <class name="com.ecommerce.tests.ShoppingTest"/>
+        </classes>
+    </test>
+</suite>
